@@ -1,0 +1,9 @@
+[package]
+name = "verified-hv-mem"
+version = "0.1.0"
+edition = "2021"
+license = "MulanPSL-2.0"
+
+[dependencies]
+vstd = { version = "0.0.0-2026-06-14-0213", default-features = false, features = ["alloc"] }
+verus_state_machines_macros = "0.0.0-2026-06-14-0213"

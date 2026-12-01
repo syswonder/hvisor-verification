@@ -1,0 +1,19 @@
+[package]
+name = "hvisor_cpu_verus_entry"
+version = "0.1.0"
+edition = "2021"
+license = "MulanPSL-2.0"
+
+[features]
+negative = []
+
+[package.metadata.verus]
+verify = true
+
+[dependencies]
+log = "0.4"
+spin = "0.10.0"
+vstd = "=0.0.0-2026-05-31-0205"
+
+[lints.rust.unexpected_cfgs]
+level = "allow"
